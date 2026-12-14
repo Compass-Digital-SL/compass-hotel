@@ -1,0 +1,11 @@
+{
+  "name": "compass-hotel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "STARWELL, a fictional Colombo city hotel. Compass Digital concept landing page.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "UNLICENSED"
+}

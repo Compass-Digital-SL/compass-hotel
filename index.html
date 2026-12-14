@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>STARWELL, a Colombo city hotel concept by Compass Digital</title>
+  <meta name="description" content="Ride a glass lift through one night at STARWELL, a fictional Colombo city hotel: room, bar, rooftop pool and breakfast. A Compass Digital concept page.">
+  <link rel="canonical" href="https://compass-hotel.vercel.app/">
+  <meta name="theme-color" content="#14123A">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://compass-hotel.vercel.app/">
+  <meta property="og:title" content="STARWELL, a Colombo city hotel concept by Compass Digital">
+  <meta property="og:description" content="A fictional city hotel told as one night in a glass lift, floor by floor. A Compass Digital portfolio concept.">
+  <meta property="og:image" content="https://compass-hotel.vercel.app/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+  <link rel="preload" href="assets/fonts/poiret-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/lexend-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=1">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "STARWELL", "url": "https://compass-hotel.vercel.app/", "description": "Concept landing page for a fictional Colombo city hotel, made by Compass Digital."}, {"@type": "Organization", "name": "STARWELL", "url": "https://compass-hotel.vercel.app/", "description": "STARWELL is a fictional city hotel, a Compass Digital portfolio concept. It is not a real business."}]}</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="masthead">
+    <a class="wordmark" href="#top" translate="no" aria-label="STARWELL, back to the top">STARWELL</a>
+    <p class="masthead__note">A Compass Digital concept</p>
+  </header>
+
+  <nav class="liftpanel" aria-label="Floors">
+    <p class="liftpanel__display" aria-live="off">
+      <svg class="liftpanel__arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 2 11 10H1z"/></svg>
+      <span class="liftpanel__floor" translate="no">G</span>
+    </p>
+    <div class="liftpanel__floors">
+      <button class="lift-btn" type="button" data-target="floor-r" aria-label="Roof: the pool"><span aria-hidden="true">R</span></button>
+      <button class="lift-btn" type="button" data-target="floor-15" aria-label="Floor 15: the bar"><span aria-hidden="true">15</span></button>
+      <button class="lift-btn" type="button" data-target="floor-08" aria-label="Floor 8: your room"><span aria-hidden="true">08</span></button>
+      <button class="lift-btn" type="button" data-target="floor-m" aria-label="Mezzanine: breakfast"><span aria-hidden="true">M</span></button>
+      <button class="lift-btn is-lit" type="button" data-target="floor-g" aria-label="Ground: the lobby"><span aria-hidden="true">G</span></button>
+    </div>
+    <div class="liftpanel__extras">
+      <button class="lift-btn lift-btn--word" type="button" data-target="rooms" aria-label="Rooms"><span aria-hidden="true">Keys</span></button>
+      <button class="lift-btn lift-btn--word" type="button" data-target="windows" aria-label="Photo gallery"><span aria-hidden="true">Views</span></button>
+      <button class="lift-btn lift-btn--word lift-btn--call" type="button" data-target="key" aria-label="Request a room"><span aria-hidden="true">Book</span></button>
+    </div>
+  </nav>
+
+  <main id="main">
+    <section class="story" id="top" aria-label="One night in the lift">
+      <div class="stage">
+        <canvas class="stage__canvas" aria-hidden="true"></canvas>
+        <div class="stops">
+          <article class="stop stop--hero" id="floor-hero" aria-labelledby="h-hero">
+            <figure class="landing landing--hero">
+              <img class="landing__photo" src="https://images.unsplash.com/photo-1746702475459-89ff401cafd8?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1746702475459-89ff401cafd8?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1746702475459-89ff401cafd8?auto=format&fit=crop&w=1600&q=70 1600w" sizes="100vw" width="1600" height="1067" alt="Two glass lifts moving up and down the inside of a tall building" fetchpriority="high" decoding="async">
+              <span class="landing__leaf landing__leaf--l" aria-hidden="true"></span>
+              <span class="landing__leaf landing__leaf--r" aria-hidden="true"></span>
+            </figure>
+            <div class="hero">
+              <h1 id="h-hero">A Colombo city hotel, seen one floor at a time</h1>
+              <p class="hero__lead">Step into the glass lift at <span translate="no">STARWELL</span> and ride it through one night: a room on the eighth, a bar on the fifteenth, the pool on the roof, then down to breakfast.</p>
+              <p class="hero__actions">
+                <a class="btn btn--neon" href="#key">Request a room</a>
+                <a class="btn btn--quiet" href="#floor-g">Ride the lift</a>
+              </p>
+              <p class="concept-note" data-sample>Concept page: <span translate="no">STARWELL</span> is a fictional hotel made by Compass Digital. Floors, rooms and services are sample content; photos are Unsplash stock.</p>
+              <p class="hero__hint" aria-hidden="true">Scroll to go up</p>
+            </div>
+          </article>
+          
+        <article class="stop" id="floor-g" data-stop="0" aria-labelledby="h-floor-g">
+          <figure class="landing" aria-hidden="false">
+            <img class="landing__photo" src="https://images.unsplash.com/photo-1730367019960-9906d9cbbf05?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1730367019960-9906d9cbbf05?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1730367019960-9906d9cbbf05?auto=format&fit=crop&w=1600&q=70 1600w" sizes="(min-width: 900px) 60vw, 100vw" width="1600" height="1067" alt="A low-lit lounge with rows of chairs and warm lamps" loading="lazy" decoding="async">
+            <span class="landing__leaf landing__leaf--l" aria-hidden="true"></span>
+            <span class="landing__leaf landing__leaf--r" aria-hidden="true"></span>
+          </figure>
+          <div class="stop__card">
+            <p class="stop__badge" aria-hidden="true">G</p>
+            <h2 id="h-floor-g">The lobby keeps its lights low</h2>
+            <p>Check-in sits right beside the lift, so the first thing you do at STARWELL is go up. The lounge stays open late for tea, short eats and people waiting for friends.</p>
+            
+          </div>
+        </article>
+        <article class="stop" id="floor-08" data-stop="1" aria-labelledby="h-floor-08">
+          <figure class="landing" aria-hidden="false">
+            <img class="landing__photo" src="https://images.unsplash.com/photo-1552858725-2758b5fb1286?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1552858725-2758b5fb1286?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1552858725-2758b5fb1286?auto=format&fit=crop&w=1600&q=70 1600w" sizes="(min-width: 900px) 60vw, 100vw" width="1600" height="1067" alt="A bedside lamp lit beside a made bed at night" loading="lazy" decoding="async">
+            <span class="landing__leaf landing__leaf--l" aria-hidden="true"></span>
+            <span class="landing__leaf landing__leaf--r" aria-hidden="true"></span>
+          </figure>
+          <div class="stop__card">
+            <p class="stop__badge" aria-hidden="true">08</p>
+            <h2 id="h-floor-08">Eighth floor: your room</h2>
+            <p>A city room with a window over the lights, blackout curtains, a desk lamp for late work and a bed made for long sleeps. Corner rooms and a roof suite sit higher up.</p>
+            
+          </div>
+        </article>
+        <article class="stop" id="floor-15" data-stop="2" aria-labelledby="h-floor-15">
+          <figure class="landing" aria-hidden="false">
+            <img class="landing__photo" src="https://images.unsplash.com/photo-1758165532022-a68f291317ba?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1758165532022-a68f291317ba?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1758165532022-a68f291317ba?auto=format&fit=crop&w=1600&q=70 1600w" sizes="(min-width: 900px) 60vw, 100vw" width="1600" height="1067" alt="A rooftop bar at night lit with neon lights" loading="lazy" decoding="async">
+            <span class="landing__leaf landing__leaf--l" aria-hidden="true"></span>
+            <span class="landing__leaf landing__leaf--r" aria-hidden="true"></span>
+          </figure>
+          <div class="stop__card">
+            <p class="stop__badge" aria-hidden="true">15</p>
+            <h2 id="h-floor-15">Fifteenth floor: the bar</h2>
+            <p>A small bar with a long counter and a view down the well. Order a tea cocktail or a lime soda and watch the lift pass through the floors below.</p>
+            
+          </div>
+        </article>
+        <article class="stop" id="floor-r" data-stop="3" aria-labelledby="h-floor-r">
+          <figure class="landing" aria-hidden="false">
+            <img class="landing__photo" src="https://images.unsplash.com/photo-1776361964513-86fba5039617?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1776361964513-86fba5039617?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1776361964513-86fba5039617?auto=format&fit=crop&w=1600&q=70 1600w" sizes="(min-width: 900px) 60vw, 100vw" width="1600" height="1067" alt="An infinity pool on a roof looking over a city skyline at dusk" loading="lazy" decoding="async">
+            <span class="landing__leaf landing__leaf--l" aria-hidden="true"></span>
+            <span class="landing__leaf landing__leaf--r" aria-hidden="true"></span>
+          </figure>
+          <div class="stop__card">
+            <p class="stop__badge" aria-hidden="true">R</p>
+            <h2 id="h-floor-r">Roof: the pool after dark</h2>
+            <p>The pool on the roof stays open into the evening, lit from below, with the city on three sides and the stars over the top of the well.</p>
+            
+          </div>
+        </article>
+        <article class="stop" id="floor-m" data-stop="4" aria-labelledby="h-floor-m">
+          <figure class="landing" aria-hidden="false">
+            <img class="landing__photo" src="https://images.unsplash.com/photo-1784217066863-49aa1baaa843?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1784217066863-49aa1baaa843?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1784217066863-49aa1baaa843?auto=format&fit=crop&w=1600&q=70 1600w" sizes="(min-width: 900px) 60vw, 100vw" width="1600" height="1067" alt="A breakfast table with orange juice, pastries and coffee" loading="lazy" decoding="async">
+            <span class="landing__leaf landing__leaf--l" aria-hidden="true"></span>
+            <span class="landing__leaf landing__leaf--r" aria-hidden="true"></span>
+          </figure>
+          <div class="stop__card">
+            <p class="stop__badge" aria-hidden="true">M</p>
+            <h2 id="h-floor-m">Mezzanine: breakfast at first light</h2>
+            <p>The lift comes back down as the sky turns pale. Breakfast on the mezzanine: hoppers, fruit, eggs cooked to order and pots of Ceylon tea.</p>
+            
+          </div>
+        </article>
+        <article class="stop" id="floor-g-return" data-stop="5" aria-labelledby="h-floor-g-return">
+          <figure class="landing" aria-hidden="false">
+            <img class="landing__photo" src="https://images.unsplash.com/photo-1777582410084-d41765479ca8?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1777582410084-d41765479ca8?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1777582410084-d41765479ca8?auto=format&fit=crop&w=1600&q=70 1600w" sizes="(min-width: 900px) 60vw, 100vw" width="1600" height="1067" alt="A golden lobby sign above a brushed metal wall" loading="lazy" decoding="async">
+            <span class="landing__leaf landing__leaf--l" aria-hidden="true"></span>
+            <span class="landing__leaf landing__leaf--r" aria-hidden="true"></span>
+          </figure>
+          <div class="stop__card">
+            <p class="stop__badge" aria-hidden="true">G</p>
+            <h2 id="h-floor-g-return">Back on G: your key card</h2>
+            <p>Fill in the key card below to ask for a room. It comes to us on WhatsApp or email. Nothing is booked or paid on this page.</p>
+            <p class="stop__action"><a class="btn btn--neon" href="#key">Fill in your key card</a></p>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="rooms" id="rooms" aria-labelledby="h-rooms">
+      <div class="wrap">
+        <h2 id="h-rooms">Three kinds of room, three keys on the rack</h2>
+        <p class="lead">Pick a key and it goes straight onto your key card below.</p>
+        <p class="sample-note" data-sample>Sample rooms for a fictional hotel: names, floors and details are illustrative. No prices are shown.</p>
+        <ul class="rack" role="list">
+          <li class="cubby">
+            <div class="cubby__hole"><img class="cubby__photo" src="https://images.unsplash.com/photo-1549638441-b787d2e11f14?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1549638441-b787d2e11f14?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1549638441-b787d2e11f14?auto=format&fit=crop&w=1600&q=70 1600w" sizes="(min-width: 900px) 30vw, 100vw" width="1200" height="900" alt="A white bed beside a tall window" loading="lazy" decoding="async"></div>
+            <div class="cubby__key">
+              <span class="cubby__ring" aria-hidden="true"></span>
+              <div class="cubby__tag">
+                <h3>City room</h3>
+                <p>A window over the lights, a desk and a bed for two. Floors 2 to 10.</p>
+                <button class="btn btn--ghost" type="button" data-room="City room">Choose this key</button>
+              </div>
+            </div>
+          </li>
+          <li class="cubby">
+            <div class="cubby__hole"><img class="cubby__photo" src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1600&q=70 1600w" sizes="(min-width: 900px) 30vw, 100vw" width="1200" height="900" alt="A hotel bed with white linen and a headboard" loading="lazy" decoding="async"></div>
+            <div class="cubby__key">
+              <span class="cubby__ring" aria-hidden="true"></span>
+              <div class="cubby__tag">
+                <h3>Corner room</h3>
+                <p>Two windows on two sides, a reading chair and more room to unpack. Floors 11 to 16.</p>
+                <button class="btn btn--ghost" type="button" data-room="Corner room">Choose this key</button>
+              </div>
+            </div>
+          </li>
+          <li class="cubby">
+            <div class="cubby__hole"><img class="cubby__photo" src="https://images.unsplash.com/photo-1711059985570-4c32ed12a12c?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1711059985570-4c32ed12a12c?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1711059985570-4c32ed12a12c?auto=format&fit=crop&w=1600&q=70 1600w" sizes="(min-width: 900px) 30vw, 100vw" width="1200" height="900" alt="A wide bed with white sheets in a calm room" loading="lazy" decoding="async"></div>
+            <div class="cubby__key">
+              <span class="cubby__ring" aria-hidden="true"></span>
+              <div class="cubby__tag">
+                <h3>Roof suite</h3>
+                <p>The top floor beside the pool, with a sitting room and a door you can leave open to the night.</p>
+                <button class="btn btn--ghost" type="button" data-room="Roof suite">Choose this key</button>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="windows" id="windows" aria-labelledby="h-windows">
+      <div class="wrap">
+        <h2 id="h-windows">Lit windows from around the house</h2>
+        <p class="lead">Each window turns its light on when you point at it. Open one to see it larger.</p>
+      </div>
+      <div class="facade-wrap">
+        <ul class="facade" role="list">
+            <li class="window"><button class="window__btn" type="button" data-full="https://images.unsplash.com/photo-1777841653359-3701ac1d9bb6?auto=format&fit=crop&w=1600&q=70" data-alt="Lift buttons with the lobby button lit">
+              <img class="window__photo" src="https://images.unsplash.com/photo-1777841653359-3701ac1d9bb6?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1777841653359-3701ac1d9bb6?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1777841653359-3701ac1d9bb6?auto=format&fit=crop&w=1600&q=70 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="800" height="1000" alt="Lift buttons with the lobby button lit" loading="lazy" decoding="async">
+              <span class="visually-hidden">View larger: Lift buttons with the lobby button lit</span>
+            </button></li>
+            <li class="window"><button class="window__btn" type="button" data-full="https://images.unsplash.com/photo-1699166877362-73cba7e56867?auto=format&fit=crop&w=1600&q=70" data-alt="A building at night with many lit windows">
+              <img class="window__photo" src="https://images.unsplash.com/photo-1699166877362-73cba7e56867?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1699166877362-73cba7e56867?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1699166877362-73cba7e56867?auto=format&fit=crop&w=1600&q=70 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="800" height="1000" alt="A building at night with many lit windows" loading="lazy" decoding="async">
+              <span class="visually-hidden">View larger: A building at night with many lit windows</span>
+            </button></li>
+            <li class="window"><button class="window__btn" type="button" data-full="https://images.unsplash.com/photo-1552858725-a19e7fcd3ac4?auto=format&fit=crop&w=1600&q=70" data-alt="A study lamp lit beside a bed">
+              <img class="window__photo" src="https://images.unsplash.com/photo-1552858725-a19e7fcd3ac4?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1552858725-a19e7fcd3ac4?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1552858725-a19e7fcd3ac4?auto=format&fit=crop&w=1600&q=70 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="800" height="1000" alt="A study lamp lit beside a bed" loading="lazy" decoding="async">
+              <span class="visually-hidden">View larger: A study lamp lit beside a bed</span>
+            </button></li>
+            <li class="window"><button class="window__btn" type="button" data-full="https://images.unsplash.com/photo-1774281336601-300e9192e6a6?auto=format&fit=crop&w=1600&q=70" data-alt="A rooftop pool with the city skyline at sunset">
+              <img class="window__photo" src="https://images.unsplash.com/photo-1774281336601-300e9192e6a6?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1774281336601-300e9192e6a6?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1774281336601-300e9192e6a6?auto=format&fit=crop&w=1600&q=70 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="800" height="1000" alt="A rooftop pool with the city skyline at sunset" loading="lazy" decoding="async">
+              <span class="visually-hidden">View larger: A rooftop pool with the city skyline at sunset</span>
+            </button></li>
+            <li class="window"><button class="window__btn" type="button" data-full="https://images.unsplash.com/photo-1689239719024-8f0866438b46?auto=format&fit=crop&w=1600&q=70" data-alt="A drink standing on a bar counter">
+              <img class="window__photo" src="https://images.unsplash.com/photo-1689239719024-8f0866438b46?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1689239719024-8f0866438b46?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1689239719024-8f0866438b46?auto=format&fit=crop&w=1600&q=70 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="800" height="1000" alt="A drink standing on a bar counter" loading="lazy" decoding="async">
+              <span class="visually-hidden">View larger: A drink standing on a bar counter</span>
+            </button></li>
+            <li class="window"><button class="window__btn" type="button" data-full="https://images.unsplash.com/photo-1646473224733-780716f42c80?auto=format&fit=crop&w=1600&q=70" data-alt="A breakfast tray on a bed">
+              <img class="window__photo" src="https://images.unsplash.com/photo-1646473224733-780716f42c80?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1646473224733-780716f42c80?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1646473224733-780716f42c80?auto=format&fit=crop&w=1600&q=70 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="800" height="1000" alt="A breakfast tray on a bed" loading="lazy" decoding="async">
+              <span class="visually-hidden">View larger: A breakfast tray on a bed</span>
+            </button></li>
+            <li class="window"><button class="window__btn" type="button" data-full="https://images.unsplash.com/photo-1580163661353-f378bf4d1a20?auto=format&fit=crop&w=1600&q=70" data-alt="A long hallway with its lights on">
+              <img class="window__photo" src="https://images.unsplash.com/photo-1580163661353-f378bf4d1a20?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1580163661353-f378bf4d1a20?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1580163661353-f378bf4d1a20?auto=format&fit=crop&w=1600&q=70 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="800" height="1000" alt="A long hallway with its lights on" loading="lazy" decoding="async">
+              <span class="visually-hidden">View larger: A long hallway with its lights on</span>
+            </button></li>
+            <li class="window"><button class="window__btn" type="button" data-full="https://images.unsplash.com/photo-1659772145244-abafbe5a58c3?auto=format&fit=crop&w=1600&q=70" data-alt="A tall building with many windows">
+              <img class="window__photo" src="https://images.unsplash.com/photo-1659772145244-abafbe5a58c3?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1659772145244-abafbe5a58c3?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1659772145244-abafbe5a58c3?auto=format&fit=crop&w=1600&q=70 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="800" height="1000" alt="A tall building with many windows" loading="lazy" decoding="async">
+              <span class="visually-hidden">View larger: A tall building with many windows</span>
+            </button></li>
+            <li class="window"><button class="window__btn" type="button" data-full="https://images.unsplash.com/photo-1561501878-aabd62634533?auto=format&fit=crop&w=1600&q=70" data-alt="Lounge chairs beside a pool">
+              <img class="window__photo" src="https://images.unsplash.com/photo-1561501878-aabd62634533?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1561501878-aabd62634533?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1561501878-aabd62634533?auto=format&fit=crop&w=1600&q=70 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="800" height="1000" alt="Lounge chairs beside a pool" loading="lazy" decoding="async">
+              <span class="visually-hidden">View larger: Lounge chairs beside a pool</span>
+            </button></li>
+        </ul>
+      </div>
+      <dialog class="viewer" aria-label="Photo">
+        <img class="viewer__img" src="" alt="" width="1600" height="1067">
+        <button class="viewer__close btn btn--ghost" type="button">Close</button>
+      </dialog>
+    </section>
+
+    <section class="key" id="key" aria-labelledby="h-key">
+      <div class="wrap">
+        <h2 id="h-key">Fill in your key card</h2>
+        <p class="lead">Write your stay on the sleeve, then tap the card on the reader. It turns into a message for WhatsApp or email that you send yourself.</p>
+        <div class="keydesk">
+          <form class="sleeve" novalidate>
+            <p class="sleeve__head" aria-hidden="true"><span translate="no">STARWELL</span> key sleeve</p>
+            <div class="row2">
+              <p class="field">
+                <label for="f-in">Arriving</label>
+                <input id="f-in" name="arrive" type="date" required aria-describedby="e-in">
+                <span class="field__error" id="e-in"></span>
+              </p>
+              <p class="field">
+                <label for="f-out">Leaving</label>
+                <input id="f-out" name="leave" type="date" required aria-describedby="e-out">
+                <span class="field__error" id="e-out"></span>
+              </p>
+            </div>
+            <div class="field field--guests">
+              <span class="field__label" id="l-guests">Guests</span>
+              <div class="stepper" role="group" aria-labelledby="l-guests">
+                <button type="button" class="stepper__btn" data-step="-1" aria-label="One guest fewer">
+                  <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10"/></svg></button>
+                <output class="stepper__value" name="guests" aria-live="polite">2</output>
+                <button type="button" class="stepper__btn" data-step="1" aria-label="One guest more">
+                  <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M8 3v10"/></svg></button>
+              </div>
+            </div>
+            <fieldset class="field field--rooms">
+              <legend>Room</legend>
+              <label class="chip"><input type="radio" name="room" value="City room" checked><span>City room</span></label>
+              <label class="chip"><input type="radio" name="room" value="Corner room"><span>Corner room</span></label>
+              <label class="chip"><input type="radio" name="room" value="Roof suite"><span>Roof suite</span></label>
+              <label class="chip"><input type="radio" name="room" value="Not sure yet"><span>Not sure yet</span></label>
+            </fieldset>
+            <div class="row2">
+              <p class="field">
+                <label for="f-name">Your name</label>
+                <input id="f-name" name="name" type="text" autocomplete="name" required placeholder="Name on the card…" aria-describedby="e-name">
+                <span class="field__error" id="e-name"></span>
+              </p>
+              <p class="field">
+                <label for="f-phone">Phone or WhatsApp</label>
+                <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+94 7…" aria-describedby="e-phone">
+                <span class="field__error" id="e-phone"></span>
+              </p>
+            </div>
+            <p class="field">
+              <label for="f-email">Email (optional)</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@example.com…" aria-describedby="e-email">
+              <span class="field__error" id="e-email"></span>
+            </p>
+            <p class="field">
+              <label for="f-note">Anything we should know (optional)</label>
+              <textarea id="f-note" name="note" rows="2" placeholder="Late arrival, a quiet floor, a cot…"></textarea>
+            </p>
+            <p class="sleeve__submit">
+              <button class="btn btn--neon" type="submit">Tap the card on the reader</button>
+            </p>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="cardside">
+            <div class="keycard" aria-hidden="true">
+              <p class="keycard__brand" translate="no">STARWELL</p>
+              <svg class="keycard__burst" viewBox="0 0 120 60"><g fill="none" stroke="currentColor" stroke-width="1"><path d="M60 58 A54 54 0 0 1 6 4M60 58 A54 54 0 0 0 114 4"/><path d="M60 58V2M60 58 18 14M60 58 102 14M60 58 6 34M60 58 114 34"/></g></svg>
+              <dl class="keycard__lines">
+                <div><dt>Guest</dt><dd data-k="name">Your name</dd></div>
+                <div><dt>Room</dt><dd data-k="room">City room</dd></div>
+                <div><dt>Stay</dt><dd data-k="stay">Pick your dates</dd></div>
+                <div><dt>Guests</dt><dd data-k="guests">2</dd></div>
+              </dl>
+              <span class="keycard__chip"></span>
+            </div>
+            <div class="reader" aria-hidden="true">
+              <span class="reader__slot"></span>
+              <span class="reader__light"></span>
+            </div>
+            <div class="summary" hidden>
+              <h3 tabindex="-1">Your request is ready to send</h3>
+              <pre class="summary__text"></pre>
+              <p class="summary__actions">
+                <a class="btn btn--neon" data-send="whatsapp" href="#" rel="noopener" target="_blank">Send on WhatsApp</a>
+                <a class="btn btn--ghost" data-send="email" href="#">Send by email</a>
+                <button class="btn btn--quiet" type="button" data-edit>Change details</button>
+              </p>
+              <p class="summary__note">This is a request, not a booking. Nothing is reserved or paid on this page.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__grid">
+      <div>
+        <p class="wordmark wordmark--small" translate="no">STARWELL</p>
+        <p class="footer__concept"><span translate="no">STARWELL</span> is a fictional city hotel, a Compass Digital portfolio concept. It is not a real business, and nothing on this page is booked, sold or paid.</p>
+      </div>
+      <div>
+        <h2 class="footer__h">Ask Compass Digital</h2>
+        <ul class="contacts" role="list">
+          <li><a data-contact="whatsapp" href="#">WhatsApp</a></li>
+          <li><a data-contact="email" href="#">Email</a></li>
+          <li><a data-contact="phone" href="#">Phone</a></li>
+          <li><span data-contact="address"></span></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer__h">Photographs</h2>
+        <p class="footer__credits">Unsplash stock, shown for illustration only, not the hotel's real rooms or staff: <a href="https://unsplash.com/photos/two-elevators-are-moving-up-and-down-a-building-toibju16f98">Yudhajit Ghosh</a>, <a href="https://unsplash.com/photos/a-room-with-a-lot-of-chairs-and-lights-afEV1IhjkLY">Nereid Ndreu</a>, <a href="https://unsplash.com/photos/table-lamp-turned-on-near-bed-DE9MM2voqKc">Jp Valery</a>, <a href="https://unsplash.com/photos/rooftop-bar-at-night-with-neon-lights-FrLPeW1urbQ">Ryan Liu</a>, <a href="https://unsplash.com/photos/infinity-pool-overlooking-city-skyline-at-dusk--RWieW0kJ1E">Aalo Lens</a>, <a href="https://unsplash.com/photos/a-buffet-table-with-orange-juice-pastries-and-coffee-Aid0k8vXwQc">Rodrigo Rodrigues | WOLF Λ R T</a>, <a href="https://unsplash.com/photos/golden-sign-reads-lobby-above-brushed-metal-qppuAq1MGhc">Christopher Stites</a>, <a href="https://unsplash.com/photos/vacant-white-bed-near-the-window-B4rEJ09-Puo">Andrew Neel</a>, <a href="https://unsplash.com/photos/white-bed-linen-on-bed-oxeCZrodz78">Point3D Commercial Imaging Ltd.</a>, <a href="https://unsplash.com/photos/a-bed-with-white-sheets-and-pillows-in-a-room-qifUgNsrWmU">Lisha Riabinina</a>, <a href="https://unsplash.com/photos/elevator-buttons-with-lobby-illuminated-GDNCf90N6Bs">Meanwhile In San Diego</a>, <a href="https://unsplash.com/photos/a-lit-up-building-with-a-lot-of-windows-yZtuVRrQZIg">Nicolas Spehler</a>, <a href="https://unsplash.com/photos/turned-on-study-lamp-beside-bed-F2SrBdv9swk">Jp Valery</a>, <a href="https://unsplash.com/photos/rooftop-pool-with-city-skyline-at-sunset-P5-kfmTJvMI">Marc Wieland</a>, <a href="https://unsplash.com/photos/a-close-up-of-a-drink-on-a-bar-Hs_h11UX858">Karol Chomka</a>, <a href="https://unsplash.com/photos/a-tray-of-food-on-a-bed-with-silverware-3PjP-h3BEsc">Alena Torgonskaya</a>, <a href="https://unsplash.com/photos/hallway-with-lights-turned-on-in-a-hallway-CuyMzXKKJEc">Ashwini Chaudhary (Monty)</a>, <a href="https://unsplash.com/photos/a-tall-building-with-many-windows-7_ZFoXw1dno">Harry Singh</a>, <a href="https://unsplash.com/photos/chairs-near-pool-EeeKjwm2vDo">Roberto Nickson</a>. Full list in CREDITS.md.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js?v=1" type="module"></script>
+</body>
+</html>
