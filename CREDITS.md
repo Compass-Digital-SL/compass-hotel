@@ -13,7 +13,7 @@ The page loads them straight from images.unsplash.com.
 | Hero (lift doors, fallback view) | Yudhajit Ghosh | https://unsplash.com/photos/two-elevators-are-moving-up-and-down-a-building-toibju16f98 | `1746702475459-89ff401cafd8` |
 | G: lobby | Nereid Ndreu | https://unsplash.com/photos/a-room-with-a-lot-of-chairs-and-lights-afEV1IhjkLY | `1730367019960-9906d9cbbf05` |
 | 08: your room | Jp Valery | https://unsplash.com/photos/table-lamp-turned-on-near-bed-DE9MM2voqKc | `1552858725-2758b5fb1286` |
-| 15: bar | Ryan Liu | https://unsplash.com/photos/rooftop-bar-at-night-with-neon-lights-FrLPeW1urbQ | `1758165532022-a68f291317ba` |
+| 15: bar | Kenneth Running | https://unsplash.com/photos/a-dimly-lit-bar-with-bottles-and-glasses-on-shelves-udPv6ANWQhU | `1758247706694-7830caadea8d` |
 | R: rooftop pool | Aalo Lens | https://unsplash.com/photos/infinity-pool-overlooking-city-skyline-at-dusk--RWieW0kJ1E | `1776361964513-86fba5039617` |
 | M: breakfast | Rodrigo Rodrigues | WOLF Λ R T | https://unsplash.com/photos/a-buffet-table-with-orange-juice-pastries-and-coffee-Aid0k8vXwQc | `1784217066863-49aa1baaa843` |
 | G: key desk | Christopher Stites | https://unsplash.com/photos/golden-sign-reads-lobby-above-brushed-metal-qppuAq1MGhc | `1777582410084-d41765479ca8` |

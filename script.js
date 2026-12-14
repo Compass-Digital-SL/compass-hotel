@@ -131,6 +131,15 @@ function initPanel() {
   });
 }
 
+// fallback: the panel lights the floor that holds the middle of the screen
+function trackFallback() {
+  const mid = window.innerHeight * 0.45;
+  const hit = [heroEl, ...stopEls].find((el) => { const r = el.getBoundingClientRect(); return r.top <= mid && r.bottom > mid; });
+  if (!hit) { trackSections(); return; }
+  const slug = hit.id.replace('floor-', '');
+  setPanel(hit === heroEl ? 'G' : floorLabel(LEVELS[slug]));
+}
+
 // fallback: lift doors open as each floor comes into view
 function initFallback() {
   document.body.classList.remove('is-3d');
@@ -138,13 +147,10 @@ function initFallback() {
     entries.forEach((en) => {
       if (!en.isIntersecting) return;
       en.target.querySelector('.landing')?.classList.add('is-open');
-      const slug = en.target.id.replace('floor-', '');
-      if (en.target.id === 'floor-hero') setPanel('G');
-      else if (LEVELS[slug] !== undefined) setPanel(floorLabel(LEVELS[slug]));
-      else setExtra(en.target.id);
     });
-  }, { rootMargin: '-35% 0px -45% 0px' });
-  [heroEl, ...stopEls, $('#rooms'), $('#windows'), $('#key')].forEach((el) => io.observe(el));
+  }, { rootMargin: '-20% 0px -30% 0px' });
+  [heroEl, ...stopEls].forEach((el) => io.observe(el));
+  trackFallback();
   if (reducedMotion) $$('.landing').forEach((l) => l.classList.add('is-open'));
 }
 
@@ -314,7 +320,7 @@ function onScroll() {
   ticking = true;
   requestAnimationFrame(() => {
     ticking = false;
-    if (mode3d) update3d();
+    if (mode3d) update3d(); else trackFallback();
     tiltFacade();
   });
 }
