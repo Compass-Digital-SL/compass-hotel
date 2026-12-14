@@ -69,8 +69,10 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 .masthead {
   position: fixed; top: 0; left: 0; z-index: 20;
   display: flex; align-items: baseline; gap: 1rem;
-  padding: max(1rem, env(safe-area-inset-top)) 1.4rem 1rem;
+  padding: max(1rem, env(safe-area-inset-top)) 1.4rem 1.6rem;
   pointer-events: none;
+  right: 0;
+  background: linear-gradient(180deg, rgba(12, 11, 38, 0.92), rgba(12, 11, 38, 0.6) 60%, transparent);
 }
 .masthead > * { pointer-events: auto; }
 .wordmark {
