@@ -62,6 +62,8 @@ function setPanel(label, dir) {
 }
 
 function setExtra(id) {
+  floorReadout.textContent = { rooms: 'K', windows: 'V', key: 'B' }[id] || floorReadout.textContent;
+  panel.dataset.dir = '';
   $$('.lift-btn', panel).forEach((b) => {
     const on = b.dataset.target === id;
     b.classList.toggle('is-lit', on);
@@ -196,8 +198,8 @@ function tiltFacade() {
   if (reducedMotion) return;
   const facade = $('.facade');
   const r = facade.getBoundingClientRect();
-  const t = clamp01((window.innerHeight - r.top) / (window.innerHeight * 0.9));
-  facade.style.setProperty('--tilt', `${(1 - t) * 34}deg`);
+  const t = clamp01((window.innerHeight - r.top) / (window.innerHeight * 0.6));
+  facade.style.setProperty('--tilt', `${(1 - t) * 26}deg`);
 }
 
 // ---------- key card form ----------

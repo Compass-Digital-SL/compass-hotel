@@ -232,14 +232,14 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 }
 .cubby__photo { width: 100%; height: 100%; object-fit: cover; opacity: .82; transition: opacity .4s, transform .8s; }
 .cubby:hover .cubby__photo, .cubby:focus-within .cubby__photo { opacity: 1; transform: scale(1.03); }
-.cubby__key { position: relative; padding-top: 1.6rem; display: flex; flex-direction: column; align-items: center; }
+.cubby__key { position: relative; padding-top: 1.6rem; display: flex; flex-direction: column; align-items: center; flex: 1; }
 .cubby__ring {
   position: absolute; top: -10px; width: 26px; height: 26px; border-radius: 50%;
   border: 2px solid var(--neon); box-shadow: var(--glow);
 }
 .cubby__ring::after { content: ""; position: absolute; left: 50%; top: 22px; width: 1px; height: 18px; background: var(--neon); }
 .cubby__tag {
-  width: 100%; padding: 1.1rem 1.1rem 1.2rem;
+  width: 100%; flex: 1; display: flex; flex-direction: column; align-items: flex-start; padding: 1.1rem 1.1rem 1.2rem;
   background: var(--neon); color: var(--deep);
   clip-path: polygon(14px 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%, 0 14px);
   transform-origin: 50% -30px; transition: transform .5s cubic-bezier(.3, 1.6, .5, 1);
@@ -247,7 +247,7 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 .cubby:hover .cubby__tag, .cubby:focus-within .cubby__tag { transform: rotate(-2deg); }
 .cubby__tag h3 { color: var(--deep); margin-bottom: 0.3rem; }
 .cubby__tag p { font-size: 0.95rem; color: #3a3566; }
-.cubby__tag .btn { color: var(--deep); border-color: rgba(12, 11, 38, .4); }
+.cubby__tag .btn { margin-top: auto; color: var(--deep); border-color: rgba(12, 11, 38, .4); }
 .cubby__tag .btn:hover { background: var(--deep); color: var(--neon); border-color: var(--deep); }
 .cubby.is-picked .cubby__tag { box-shadow: 0 0 0 3px var(--deep), 0 0 0 4px var(--neon); }
 
@@ -268,7 +268,7 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 }
 .window__btn {
   display: block; width: 100%; padding: 0; border: 0; cursor: zoom-in; background: #0a0920;
-  aspect-ratio: 4 / 5; overflow: hidden; position: relative;
+  aspect-ratio: 4 / 3; overflow: hidden; position: relative;
   box-shadow: inset 0 0 0 5px #0a0920, 0 0 0 1px rgba(255, 241, 193, .2);
 }
 .window__btn::after {
